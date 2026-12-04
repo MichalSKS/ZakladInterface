@@ -29,22 +29,23 @@ namespace ZakladInterface
             AktualizujStav();
         }
 
+        // Vrátí vybrané zařízení jako společný typ IOvladatelne
+        private IOvladatelne VybraneZarizeni()
+        {
+            if (cmbZarizeni.SelectedIndex == 0)
+                return lampa;
+            else if (cmbZarizeni.SelectedIndex == 1)
+                return ventilator;
+            else
+                return projektor;
+        }
+
         // Zapnutí vybraného zařízení
         private void BtnZapnout_Click(
             object sender, RoutedEventArgs e)
         {
-            if (cmbZarizeni.SelectedIndex == 0)
-            {
-                lampa.Zapni();
-            }
-            else if (cmbZarizeni.SelectedIndex == 1)
-            {
-                ventilator.Zapni();
-            }
-            else if (cmbZarizeni.SelectedIndex == 2)
-            {
-                projektor.Zapni();
-            }
+            IOvladatelne zarizeni = VybraneZarizeni();
+            zarizeni.Zapni();
 
             AktualizujStav();
         }
@@ -53,18 +54,8 @@ namespace ZakladInterface
         private void BtnVypnout_Click(
             object sender, RoutedEventArgs e)
         {
-            if (cmbZarizeni.SelectedIndex == 0)
-            {
-                lampa.Vypni();
-            }
-            else if (cmbZarizeni.SelectedIndex == 1)
-            {
-                ventilator.Vypni();
-            }
-            else if (cmbZarizeni.SelectedIndex == 2)
-            {
-                projektor.Vypni();
-            }
+            IOvladatelne zarizeni = VybraneZarizeni();
+            zarizeni.Vypni();
 
             AktualizujStav();
         }
