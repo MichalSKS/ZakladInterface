@@ -1,4 +1,4 @@
-﻿<Window x:Class="ZakladInterface.MainWindow"
+<Window x:Class="ZakladInterface.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
@@ -6,7 +6,7 @@
         xmlns:local="clr-namespace:ZakladInterface"
         mc:Ignorable="d"
         Title="Ovládání zařízení"
-        Height="360"
+        Height="380"
         Width="520">
 
     <Grid Margin="20">
@@ -41,6 +41,7 @@
 
                 <ComboBoxItem Content="Lampa"/>
                 <ComboBoxItem Content="Ventilátor"/>
+                <ComboBoxItem Content="Projektor"/>
 
             </ComboBox>
 
